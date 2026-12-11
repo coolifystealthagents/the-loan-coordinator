@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Clients & communication",
+    "items": [
+      {
+        "path": "/services/borrower-communication-support",
+        "title": "Borrower communication support",
+        "image": "/service-photography/borrower-communication-support.webp"
+      }
+    ]
+  },
+  {
+    "name": "Projects & operations",
+    "items": [
+      {
+        "path": "/services/closing-coordination-support",
+        "title": "Closing coordination support",
+        "image": "/service-photography/closing-coordination-support.webp"
+      },
+      {
+        "path": "/services/loan-coordination-best-practices",
+        "title": "Loan Coordination Best Practices",
+        "image": "/service-photos/loan-coordination-best-practices.webp"
+      },
+      {
+        "path": "/services/loan-coordination-services",
+        "title": "Loan Coordination Services",
+        "image": "/service-photos/loan-coordination-services.webp"
+      },
+      {
+        "path": "/services/loan-file-handoff-process",
+        "title": "Loan File Handoff Process",
+        "image": "/service-photos/loan-file-handoff-process.webp"
+      },
+      {
+        "path": "/services/loan-intake-administration",
+        "title": "Loan intake administration",
+        "image": "/service-photography/loan-intake-administration.webp"
+      },
+      {
+        "path": "/services/partner-update-support",
+        "title": "Partner update support",
+        "image": "/service-photography/partner-update-support.webp"
+      },
+      {
+        "path": "/services/post-close-file-support",
+        "title": "Post-close file support",
+        "image": "/service-photography/post-close-file-support.webp"
+      },
+      {
+        "path": "/services/processor-workflow-support",
+        "title": "Processor workflow support",
+        "image": "/service-photography/processor-workflow-support.webp"
+      }
+    ]
+  },
+  {
+    "name": "Records & reporting",
+    "items": [
+      {
+        "path": "/services/custom-loan-reporting-solutions",
+        "title": "Custom Loan Reporting Solutions",
+        "image": "/service-photos/custom-loan-reporting-solutions.webp"
+      },
+      {
+        "path": "/services/document-request-support",
+        "title": "Document request support",
+        "image": "/service-photography/document-request-support.webp"
+      },
+      {
+        "path": "/services/loan-milestone-tracking",
+        "title": "Milestone Tracking",
+        "image": "/service-photos/loan-milestone-tracking.webp"
+      },
+      {
+        "path": "/services/mortgage-document-management",
+        "title": "Mortgage Document Management",
+        "image": "/service-photos/mortgage-document-management.webp"
+      }
+    ]
+  },
+  {
+    "name": "Sales & marketing",
+    "items": [
+      {
+        "path": "/services/loan-pipeline-coordination",
+        "title": "Loan pipeline coordination",
+        "image": "/service-photography/loan-pipeline-coordination.webp"
+      }
+    ]
+  }
+]
