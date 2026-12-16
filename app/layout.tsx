@@ -8,7 +8,7 @@ export default function RootLayout({children}:{children:React.ReactNode}){const 
           data-website-id="dc_6qcpvrm0qkl2ui"
           data-domain="theloancoordinator.com"
           strategy="afterInteractive"
-        /><Script id="motion" strategy="afterInteractive" dangerouslySetInnerHTML={{__html:motion}}/></body></html>}
+        /><Script id="motion" strategy="afterInteractive" dangerouslySetInnerHTML={{__html:motion}}/><Reader17 /></body></html>}
 
 import "./refinement.css";
 
@@ -16,3 +16,5 @@ import "./contact-fonts.css";
 import "./contact-experience.css";
 
 import "./site-chrome-fixes.css";
+
+import Reader17 from "./Reader17";
