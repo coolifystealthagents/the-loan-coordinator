@@ -1,0 +1,106 @@
+[
+  {
+    "name": "Borrower & partner communication",
+    "items": [
+      {
+        "path": "/services/borrower-communication-support",
+        "title": "Borrower communication support",
+        "description": "Coordinate approved borrower updates and route licensed lending questions.",
+        "image": "/service-overview/6e24d23657aa.webp"
+      },
+      {
+        "path": "/services/loan-coordination-best-practices",
+        "title": "Loan Coordination Best Practices",
+        "description": "Document agreed communication procedures and loan team handoff checklists.",
+        "image": "/service-overview/4863e06f5553.webp"
+      },
+      {
+        "path": "/services/partner-update-support",
+        "title": "Partner update support",
+        "description": "Coordinate approved status updates with title, insurance and real estate partners.",
+        "image": "/service-overview/5b1d54547176.webp"
+      }
+    ]
+  },
+  {
+    "name": "Closing & post-closing",
+    "items": [
+      {
+        "path": "/services/closing-coordination-support",
+        "title": "Closing coordination support",
+        "description": "Maintain closing appointment details and administrative dependency records.",
+        "image": "/service-overview/027cb139d9be.webp"
+      },
+      {
+        "path": "/services/post-close-file-support",
+        "title": "Post-close file support",
+        "description": "Organize searchable post-closing documents and unresolved follow-up records.",
+        "image": "/service-overview/bbfe23e9b7e7.webp"
+      }
+    ]
+  },
+  {
+    "name": "Loan intake & file coordination",
+    "items": [
+      {
+        "path": "/services/loan-coordination-services",
+        "title": "Loan Coordination Services",
+        "description": "Coordinate active loan records, borrower requests and assigned handoffs.",
+        "image": "/service-overview/285f8c7722bb.webp"
+      },
+      {
+        "path": "/services/loan-file-handoff-process",
+        "title": "Loan File Handoff Process",
+        "description": "Organize loan file checklists and route outstanding items to named reviewers.",
+        "image": "/service-overview/d953f1020a46.webp"
+      },
+      {
+        "path": "/services/loan-intake-administration",
+        "title": "Loan intake administration",
+        "description": "Maintain intake records and application checklists for licensed staff.",
+        "image": "/service-overview/ac3b4e29c54d.webp"
+      },
+      {
+        "path": "/services/processor-workflow-support",
+        "title": "Processor workflow support",
+        "description": "Track processor conditions, requests and review handoffs.",
+        "image": "/service-overview/4b60a102448c.webp"
+      },
+      {
+        "path": "/services/document-request-support",
+        "title": "Document request support",
+        "description": "Maintain document request histories and track outstanding borrower inputs.",
+        "image": "/service-overview/b5b0705507f4.webp"
+      },
+      {
+        "path": "/services/mortgage-document-management",
+        "title": "Mortgage Document Management",
+        "description": "Organize authorized loan document records and flag missing or duplicate files.",
+        "image": "/service-overview/b1fc7355320e.webp"
+      }
+    ]
+  },
+  {
+    "name": "Pipeline & reporting",
+    "items": [
+      {
+        "path": "/services/custom-loan-reporting-solutions",
+        "title": "Custom Loan Reporting Solutions",
+        "description": "Compile defined loan status reports from approved source records.",
+        "image": "/service-overview/1e23497e81a3.webp"
+      },
+      {
+        "path": "/services/loan-milestone-tracking",
+        "title": "Milestone Tracking",
+        "description": "Track agreed loan milestones, deadlines and responsible owners.",
+        "image": "/service-overview/dfb6a0f5afe4.webp"
+      },
+      {
+        "path": "/services/loan-pipeline-coordination",
+        "title": "Loan pipeline coordination",
+        "description": "Maintain a shared pipeline status record with next actions and owners.",
+        "image": "/service-overview/2c8eef998ef3.webp"
+      }
+    ]
+  }
+]

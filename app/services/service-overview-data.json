@@ -1,0 +1,75 @@
+{
+  "heading": "Support for every turn of the file.",
+  "intro": "Organize loan intake, document requests, borrower updates and closing handoffs around the procedures your lending team approves.",
+  "directory": "Loan coordination services",
+  "dirIntro": "Find the recurring work your team needs to assign within a clear scope.",
+  "scopeTitle": "A traceable loan file handoff",
+  "scopeIntro": "Agree on the required records, expected output, permissions and decision owner before assigning the work.",
+  "scope": [
+    [
+      "Intake, borrower communication and document requests",
+      "Define routine tasks, required inputs and approved communication instructions."
+    ],
+    [
+      "Processor queues, closing coordination and post-closing records",
+      "Maintain records, track handoffs and bring exceptions to the named reviewer."
+    ],
+    [
+      "Decisions and approvals",
+      "Lending advice, eligibility, underwriting, rates, disclosures, condition approvals and final decisions remain with licensed or authorized lending professionals."
+    ]
+  ],
+  "workflow": [
+    [
+      "Define the assignment",
+      "Start with a borrower document or loan coordination queue. Agree on volume, priorities and expected output."
+    ],
+    [
+      "Match relevant experience",
+      "Discuss the systems, skills and hours of coverage required for a realistic role."
+    ],
+    [
+      "Set up the handoff",
+      "Confirm approved loan systems, document requirements and escalation contacts. Agree on an initial representative assignment."
+    ],
+    [
+      "Review and refine",
+      "With your named owner, review file completeness, outstanding conditions and ownership before expanding the scope."
+    ]
+  ],
+  "faqIntro": "Clarify the assignment, access and review responsibilities before starting.",
+  "faq": [
+    [
+      "Can we start with a borrower document or loan coordination queue?",
+      "Yes. Agree on the expected output, recurring tasks and named reviewer before adding related responsibilities."
+    ],
+    [
+      "Can the assistant work in our existing systems?",
+      "Discuss approved loan systems, document requirements and escalation contacts during scoping. Your team controls permissions and training."
+    ],
+    [
+      "Who approves the completed work?",
+      "Lending advice, eligibility, underwriting, rates, disclosures, condition approvals and final decisions remain with licensed or authorized lending professionals."
+    ],
+    [
+      "What should we prepare for the first consultation?",
+      "Bring a redacted example, expected workload and review criteria. Discuss how to review file completeness, outstanding conditions and ownership."
+    ]
+  ],
+  "close": [
+    "Discuss the work you need to hand over.",
+    "Share the recurring tasks, systems, coverage requirements and review process. We can help define a useful starting assignment."
+  ],
+  "heroId": "cta-services-hero-free",
+  "ctaId": "cta-services-closing-free",
+  "directoryId": "",
+  "scopeCtaId": "",
+  "heroLabel": "Contact us",
+  "ctaLabel": "Book a Free Consultation",
+  "hero": {
+    "src": "/service-overview/hero.webp",
+    "alt": "Office team handling communications at their computers",
+    "width": 1320,
+    "height": 880
+  }
+}
