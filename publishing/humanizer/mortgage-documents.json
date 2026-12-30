@@ -1,0 +1,24 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/mortgage-documents.before.md",
+  "before_sha256": "1ad8a474cf6c996afd8e5342add5e6e4e4f9e0cc9b9ce898e500e9dbb6c2bed5",
+  "audit_path": "publishing/humanizer/mortgage-documents.audit.md",
+  "final_sha256": "f62cf3cdf4bebac2e871ffc9c51b5f2c3b2afc9cb845aeb3fb5cbf706638dead",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Mortgage Documents You Need to Know",
+    "Overview of Mortgage Documentation",
+    "Income and Employment Verification Documents",
+    "Credit and Financial History Documents",
+    "Additional Documents Lenders May Request",
+    "Mortgage Document FAQ"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
