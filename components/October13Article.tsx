@@ -96,10 +96,12 @@ function Related({type,slugs}:{type:'blog'|'research';slugs:string[]}) {
 }
 
 function InlineText({text}:{text:string}) {
-  const parts=text.split(/(\[[^\]]+\]\([^)]+\))/g);
+  const parts=text.split(/(\[[^\]]+\]\([^)]+\)|<strong>.*?<\/strong>)/g);
   return <>{parts.map((part,index)=>{
     const link=part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
     if(link)return <a key={index} href={link[2]}>{link[1]}</a>;
+    const bold=part.match(/^<strong>(.*?)<\/strong>$/);
+    if(bold)return <strong key={index}>{bold[1]}</strong>;
     return part?<span key={index}>{part}</span>:null;
   })}</>;
 }
