@@ -22,3 +22,179 @@ header.site-shell-header .site-shell-brand a.site-shell-parent {
   align-items: center;
   min-height: 24px;
 }
+
+/* Owner article layout: compact split hero, full-height sticky rail, body CTA banners. */
+.owner-article-page .owner-split-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 42%);
+  gap: 40px;
+  align-items: center;
+  margin: 0 0 32px;
+  padding: 0 0 36px;
+  border-bottom: 1px solid color-mix(in srgb, var(--ink) 16%, transparent);
+}
+.owner-article-page .owner-hero-copy { min-width: 0; }
+.owner-article-page .owner-hero-copy h1 {
+  margin: 8px 0 16px;
+  font: 500 clamp(34px, 4.2vw, 56px)/1.06 var(--display, Georgia, serif);
+  letter-spacing: -0.03em;
+}
+.owner-article-page .owner-hero-copy .lede {
+  max-width: 60ch;
+  margin: 0 0 16px;
+  font-size: 1.08rem;
+  line-height: 1.6;
+}
+.owner-article-page .owner-hero-copy .article-byline {
+  margin: 0;
+  font-size: 0.9rem;
+  color: color-mix(in srgb, var(--ink) 72%, transparent);
+}
+.owner-article-page .owner-hero-media { min-width: 0; margin: 0; }
+.owner-article-page .owner-hero-image {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  aspect-ratio: 1200 / 630;
+  object-fit: cover;
+  border: 1px solid color-mix(in srgb, var(--ink) 16%, transparent);
+  border-radius: var(--radius);
+}
+.owner-article-page .owner-article-grid.article-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  gap: 40px;
+  align-items: start;
+  padding: 0;
+}
+.owner-article-page .article-body { width: 100%; max-width: 820px; min-width: 0; }
+.owner-article-page .article-body h2 { scroll-margin-top: 112px; }
+.owner-article-page .owner-article-rail.sidebar {
+  position: sticky;
+  top: 96px;
+  z-index: 5;
+  align-self: start;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  order: 0;
+  width: 100%;
+  height: calc(100vh - 112px);
+  min-height: calc(100vh - 112px);
+  max-height: calc(100vh - 112px);
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+  padding: 0 4px 8px 0;
+  border: 0;
+  background: transparent;
+}
+.owner-article-page .owner-article-rail .card { padding: 18px; border-radius: 16px; }
+.owner-article-page .owner-article-rail .article-toc h2 { margin: 0 0 0.6rem; }
+.owner-article-page .owner-article-rail .article-toc ol { margin: 0; padding-left: 1.1rem; display: grid; gap: 0.35rem; }
+.owner-article-page .owner-article-rail .article-toc a { color: var(--ink); text-decoration: underline; text-underline-offset: 2px; }
+.owner-article-page .owner-article-rail .owner-details-card h2 { margin: 0 0 0.5rem; font-size: 1rem; line-height: 1.3; letter-spacing: 0; }
+.owner-article-page .owner-article-rail .owner-details-card p { margin: 0.35rem 0; font-size: 0.88rem; line-height: 1.5; }
+.owner-article-page .owner-article-rail .owner-sidebar-card h3 { margin: 0 0 0.5rem; }
+.owner-article-page .owner-article-rail .owner-sidebar-card p { margin: 0 0 0.9rem; font-size: 0.9rem; line-height: 1.55; }
+.owner-article-page .owner-sidebar-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-width: 44px;
+  min-height: 48px;
+  padding: 12px 16px;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+}
+.owner-article-page .owner-sidebar-cta:hover,
+.owner-article-page .owner-sidebar-cta:focus-visible { color: #fff; text-decoration: none; filter: brightness(1.08); }
+.owner-article-page .owner-sheet-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin: 28px 0;
+  padding: 26px 28px;
+  border: 1px solid color-mix(in srgb, var(--ink) 24%, transparent);
+  border-radius: var(--radius);
+  background: var(--ink);
+  color: var(--bg);
+}
+.owner-article-page .owner-banner-top { margin: 0 0 28px; }
+.owner-article-page .owner-banner-middle { margin: 34px 0; }
+.owner-article-page .owner-banner-bottom { margin: 32px 0 0; }
+.owner-article-page .owner-banner-copy { min-width: 0; }
+.owner-article-page .owner-banner-eyebrow {
+  margin: 0 0 8px;
+  color: var(--metal);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+.owner-article-page .owner-sheet-banner h3 {
+  margin: 0 0 8px;
+  color: #fff;
+  font: 600 clamp(1.25rem, 2.2vw, 1.75rem)/1.15 var(--display, Georgia, serif);
+  letter-spacing: -0.015em;
+}
+.owner-article-page .owner-banner-text {
+  margin: 0;
+  color: #e8e2d4;
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+.owner-article-page .owner-sheet-banner-button {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 48px;
+  padding: 12px 20px;
+  border: 1px solid var(--metal);
+  border-radius: 999px;
+  background: var(--metal);
+  color: var(--ink);
+  font-weight: 800;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.owner-article-page .owner-sheet-banner-button:hover,
+.owner-article-page .owner-sheet-banner-button:focus-visible { color: var(--ink); text-decoration: none; filter: brightness(1.06); }
+@media (max-width: 1023px) {
+  .owner-article-page .owner-split-hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+    margin-bottom: 24px;
+    padding-bottom: 26px;
+  }
+  .owner-article-page .owner-hero-media { width: 100%; }
+  .owner-article-page .owner-hero-image { max-width: 100%; }
+  .owner-article-page .owner-article-grid.article-layout { display: block; }
+  .owner-article-page .owner-article-rail.sidebar {
+    position: static;
+    top: auto;
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    overflow: visible;
+    overscroll-behavior: auto;
+    margin-top: 28px;
+    padding: 0;
+  }
+  .owner-article-page .owner-sheet-banner { flex-direction: column; align-items: flex-start; gap: 16px; padding: 22px 20px; }
+  .owner-article-page .owner-sheet-banner-button { width: 100%; white-space: normal; }
+}
