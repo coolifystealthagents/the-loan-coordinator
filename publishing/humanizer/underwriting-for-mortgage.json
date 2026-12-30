@@ -1,0 +1,26 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/underwriting-for-mortgage.before.md",
+  "before_sha256": "0470e9733e755708f89868bed1c33b1d931cbf07b540df0c070effe1cce67848",
+  "audit_path": "publishing/humanizer/underwriting-for-mortgage.audit.md",
+  "final_sha256": "52fa182b91a7968ce69ecf23c3a48ec1e958ee2e69937274d81bbeb2d8434b2d",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "What is the Mortgage Underwriting Process?",
+    "Definition and purpose of mortgage underwriting",
+    "Step-by-step overview of the underwriting process",
+    "Key criteria underwriters evaluate (credit, income, assets)",
+    "Common documentation required during underwriting",
+    "Factors that can delay or expedite underwriting",
+    "How underwriting decisions impact loan approval",
+    "Mortgage Underwriting FAQ"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
